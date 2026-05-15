@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    background: #f5f5f5;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+    flex-wrap: wrap;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background: #2f8f5b;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    min-height: 100vh;
+}
+
+.logo {
+    margin-bottom: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 15px;
+    margin-bottom: 0;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #1f5a3f;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.logout {
+    margin-top: auto;
+    padding: 10px 15px;
+    border: none;
+    background: #fff;
+    color: #2f8f5b;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-size: 13px;
+}
+
+.logout:hover {
+    background: #e8e8e8;
+    transform: scale(1.02);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background: #fff;
+    min-width: 0;
+    overflow-y: auto;
+}
+
+/* Top Bar */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;\n    gap: 15px;\n}\n\n.top-bar h1 {\n    font-size: 24px;\n    color: #2f8f5b;\n}\n\n.profile-btn {\n    background: #2f8f5b;\n    color: #fff;\n    border: none;\n    padding: 10px 15px;\n    border-radius: 6px;\n    cursor: pointer;\n    transition: all 0.3s ease;\n    font-size: 13px;\n    white-space: nowrap;\n}\n\n.profile-btn:hover {\n    background: #1f5a3f;\n}\n\n/* Cards */\n.card {\n    margin-bottom: 40px;\n    padding: 25px;\n    background: #fff;\n    border-radius: 8px;\n    box-shadow: 0 2px 5px rgba(0,0,0,0.1);\n    width: 100%;\n}\n\n.card h3 {\n    margin-top: 0;\n    margin-bottom: 15px;\n    color: #2f8f5b;\n    font-size: 18px;\n}\n\n.subtitle {\n    font-size: 13px;\n    margin-bottom: 15px;\n    color: #666;\n}\n\nlabel {\n    display: block;\n    margin: 10px 0 5px;\n    font-weight: bold;\n    color: #333;\n    font-size: 13px;\n}\n\ninput, textarea {\n    width: 100%;\n    padding: 10px;\n    border-radius: 4px;\n    border: 1px solid #ccc;\n    font-size: 13px;\n    font-family: Arial, sans-serif;\n    transition: border-color 0.3s ease;\n}\n\ninput:focus, textarea:focus {\n    outline: none;\n    border-color: #2f8f5b;\n    box-shadow: 0 0 5px rgba(47, 143, 91, 0.2);\n}\n\ntextarea {\n    min-height: 80px;\n    resize: vertical;\n}\n\n.primary-btn {\n    margin-top: 15px;\n    padding: 10px 20px;\n    background: #2f8f5b;\n    border: none;\n    color: #fff;\n    border-radius: 6px;\n    cursor: pointer;\n    font-weight: bold;\n    transition: all 0.3s ease;\n    font-size: 13px;\n}\n\n.primary-btn:hover {\n    background: #1f5a3f;\n}\n\n/* Footer */\nfooter {\n    margin-top: 50px;\n    padding-top: 20px;\n    font-size: 12px;\n    color: #999;\n    border-top: 1px solid #eee;\n    text-align: center;\n}\n\n/* ===== RESPONSIVE DESIGN ===== */\n\n/* SMALL PHONES (320px - 479px) */\n@media (max-width: 479px) {\n    html {\n        font-size: 13px;\n    }\n\n    body {\n        font-size: 12px;\n    }\n\n    .container {\n        flex-direction: column;\n        min-height: auto;\n    }\n\n    .sidebar {\n        width: 100%;\n        padding: 10px;\n        min-height: auto;\n        flex-direction: column;\n    }\n\n    .logo {\n        margin-bottom: 10px;\n        font-size: 14px;\n    }\n\n    .sidebar nav {\n        flex-direction: column;\n        gap: 5px;\n    }\n\n    .sidebar nav a {\n        padding: 10px;\n        font-size: 11px;\n        margin-bottom: 0;\n    }\n\n    .logout {\n        margin-top: 10px;\n        padding: 10px;\n        font-size: 11px;\n        width: 100%;\n    }\n\n    .main-content {\n        padding: 12px;\n        flex: 1;\n        width: 100%;\n    }\n\n    .top-bar {\n        flex-direction: column;\n        gap: 10px;\n        margin-bottom: 20px;\n    }\n\n    .top-bar h1 {\n        font-size: 16px;\n        width: 100%;\n    }\n\n    .profile-btn {\n        width: 100%;\n        padding: 10px;\n        font-size: 12px;\n    }\n\n    .card {\n        padding: 12px;\n        margin-bottom: 15px;\n    }\n\n    .card h3 {\n        font-size: 13px;\n        margin-bottom: 10px;\n    }\n\n    .subtitle {\n        font-size: 11px;\n    }\n\n    input, textarea {\n        padding: 8px;\n        font-size: 12px;\n    }\n\n    label {\n        font-size: 12px;\n        margin: 8px 0 4px;\n    }\n\n    .primary-btn {\n        padding: 10px 15px;\n        font-size: 12px;\n    }\n\n    footer {\n        margin-top: 30px;\n        font-size: 11px;\n    }\n}\n\n/* MEDIUM PHONES & TABLETS (480px - 767px) */\n@media (min-width: 480px) and (max-width: 767px) {\n    html {\n        font-size: 14px;\n    }\n\n    body {\n        font-size: 13px;\n    }\n\n    .container {\n        flex-direction: column;\n    }\n\n    .sidebar {\n        width: 100%;\n        padding: 15px;\n        min-height: auto;\n        flex-direction: row;\n        flex-wrap: wrap;\n        align-items: flex-start;\n    }\n\n    .logo {\n        margin-bottom: 0;\n        margin-right: 15px;\n        padding-right: 15px;\n        border-right: 2px solid rgba(255,255,255,0.3);\n        font-size: 15px;\n    }\n\n    .sidebar nav {\n        flex-direction: row;\n        flex-wrap: wrap;\n        gap: 6px;\n        flex: 1;\n    }\n\n    .sidebar nav a {\n        flex: 0 1 auto;\n        padding: 8px 10px;\n        font-size: 11px;\n        margin-bottom: 0;\n        min-width: 80px;\n    }\n\n    .logout {\n        margin-top: 0;\n        margin-left: auto;\n        width: auto;\n        padding: 8px 12px;\n        font-size: 11px;\n        white-space: nowrap;\n    }\n\n    .main-content {\n        padding: 20px;\n        width: 100%;\n    }\n\n    .top-bar {\n        flex-direction: column;\n        gap: 15px;\n        margin-bottom: 20px;\n    }\n\n    .top-bar h1 {\n        font-size: 18px;\n    }\n\n    .profile-btn {\n        width: 100%;\n        font-size: 13px;\n    }\n\n    .card {\n        padding: 18px;\n        margin-bottom: 25px;\n    }\n\n    .card h3 {\n        font-size: 15px;\n    }\n\n    input, textarea {\n        padding: 8px;\n        font-size: 13px;\n    }\n}\n\n/* TABLETS (768px - 1024px) */\n@media (min-width: 768px) and (max-width: 1024px) {\n    html {\n        font-size: 15px;\n    }\n\n    body {\n        font-size: 14px;\n    }\n\n    .sidebar {\n        width: 200px;\n        padding: 20px 15px;\n        min-height: 100vh;\n    }\n\n    .logo {\n        margin-bottom: 25px;\n        font-size: 16px;\n    }\n\n    .sidebar nav a {\n        padding: 10px;\n        font-size: 13px;\n    }\n\n    .main-content {\n        padding: 25px;\n        flex: 1;\n    }\n\n    .top-bar h1 {\n        font-size: 22px;\n    }\n\n    .card {\n        max-width: 100%;\n        padding: 20px;\n    }\n\n    .card h3 {\n        font-size: 17px;\n    }\n}\n\n/* DESKTOPS (1025px and above) */\n@media (min-width: 1025px) {\n    html {\n        font-size: 16px;\n    }\n\n    body {\n        font-size: 14px;\n    }\n\n    .sidebar {\n        width: 250px;\n        padding: 20px;\n        min-height: 100vh;\n        position: fixed;\n        left: 0;\n        top: 0;\n        bottom: 0;\n    }\n\n    .logo {\n        margin-bottom: 30px;\n        font-size: 18px;\n    }\n\n    .sidebar nav a {\n        padding: 12px 15px;\n        font-size: 14px;\n        margin-bottom: 8px;\n    }\n\n    .main-content {\n        margin-left: 250px;\n        padding: 30px;\n        flex: 1;\n    }\n\n    .top-bar h1 {\n        font-size: 26px;\n    }\n\n    .card {\n        max-width: 100%;\n        padding: 25px;\n        margin-bottom: 40px;\n    }\n\n    .card h3 {\n        margin-bottom: 20px;\n        font-size: 18px;\n    }\n\n    input, textarea {\n        padding: 10px;\n        font-size: 14px;\n    }\n}\n\n/* LANDSCAPE MODE */\n@media (max-height: 600px) and (orientation: landscape) {\n    .sidebar {\n        min-height: auto;\n        padding: 10px 15px;\n    }\n\n    .main-content {\n        padding: 15px;\n    }\n\n    .card {\n        padding: 15px;\n        margin-bottom: 20px;\n    }\n}
